@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahana | Portfolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"><style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background: rgba(15,23,42,0.85);
+    backdrop-filter: blur(12px);
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.typing {
+    color: #38bdf8;
+    border-right: 2px solid;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+.btn-custom {
+    background: linear-gradient(45deg,#38bdf8,#0ea5e9);
+    border: none;
+    color: #000;
+    padding: 10px 20px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.card {
+    background: rgba(30,41,59,0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.4s;
+    color: #ffffff;
+}
+
+.card h5 {
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+.card p {
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+.timeline {
+    border-left: 2px solid #38bdf8;
+    padding-left: 20px;
+}
+
+.timeline-item {
+    margin-bottom: 20px;
+}
+
+.progress {
+    height: 8px;
+    background: #1e293b;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg,#38bdf8,#0ea5e9);
+}
+
+input, textarea {
+    background: #1e293b !important;
+    border: 1px solid #38bdf8 !important;
+    color: #ffffff !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #cbd5f5 !important;
+}
+
+h1, h2, h3, h4, h5, p, label {
+    color: #ffffff !important;
+}
+
+.footer {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fix section visibility */
+section {
+    display: block;
+}
+
+#contact, #skills, #projects, #education, #about {
+    min-height: 100vh;
+}
+
+/* Improve spacing so sections are visible */
+.section {
+    padding-top: 120px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+    margin-bottom: 20px;
+}
+
+</style></head><body><nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">Shahana</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav><section class="hero" id="home">
+<div class="container">
+<img src="IMG_20260212_093853.jpg" alt="Shahana" class="profile-img">
+<h1>Hi, I'm Shahana</h1>
+<h4><span class="typing" id="typing"></span></h4>
+<p class="mt-3">MCA Student passionate about Python, problem-solving, and software development.</p>
+<a href="#contact" class="btn btn-custom mt-3">Hire Me</a>
+</div>
+</section><section class="section fade-in" id="about">
+<div class="container text-center">
+<h2>About Me</h2>
+<p>I am an MCA student with a strong foundation in computer science and a passion for building software solutions. I enjoy coding in Python and continuously improving my technical and problem-solving skills.</p>
+</div>
+</section><section class="section fade-in" id="education">
+<div class="container">
+<h2 class="text-center">Education</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h5>MCA (Present)</h5>
+<p>Lourdes Matha College of Science and Technology</p>
+</div><div class="timeline-item">
+<h5>BSc Computer Science (2022 - 2025)</h5>
+<p>RPM Arts and Science College, Neyyattinkara</p>
+<p>CGPA: 7.3 / 10</p>
+</div>
+</div>
+</div>
+</div>
+</section><section class="section fade-in" id="projects">
+<div class="container">
+<h2 class="text-center">Projects</h2>
+<div class="row"><div class="col-md-6">
+<div class="card p-3">
+<h5>College Management System</h5>
+<p>A group project designed to manage student records, attendance, and academic details efficiently. Built with a focus on database integration and user-friendly interface.</p>
+</div>
+</div><div class="col-md-6">
+<div class="card p-3">
+<h5>Eye Disease Prediction System</h5>
+<p>A machine learning-based project that predicts eye diseases using input data. Focused on applying AI concepts for healthcare solutions and improving prediction accuracy.</p>
+</div>
+</div></div>
+</div>
+</section><section class="section fade-in" id="skills">
+<div class="container">
+<h2 class="text-center">Skills</h2><h5 class="mt-4">Programming Languages</h5>
+<p>Python</p><h5 class="mt-4">Soft Skills</h5>
+<ul>
+<li>Communication Skills</li>
+<li>Problem-Solving</li>
+<li>Teamwork</li>
+<li>Willingness to Learn</li>
+</ul></div>
+</section><section class="section fade-in" id="personal">
+<div class="container">
+<h2 class="text-center">Personal Information</h2>
+<div class="row justify-content-center">
+<div class="col-md-6">
+<ul class="list-group list-group-flush">
+<li class="list-group-item bg-transparent text-white">Full Name: Shahana B. N</li>
+<li class="list-group-item bg-transparent text-white">Gender: Female</li>
+<li class="list-group-item bg-transparent text-white">Nationality: Indian</li>
+<li class="list-group-item bg-transparent text-white">Languages Known: English, Malayalam</li>
+<li class="list-group-item bg-transparent text-white">Email: bnshahana4@gmail.com</li>
+</ul>
+</div>
+</div>
+</div>
+</section><section class="section fade-in" id="contact">
+<div class="container">
+<h2 class="text-center">Contact</h2>
+<form onsubmit="return sendMsg()">
+<div class="mb-3"><input type="text" class="form-control" id="name" placeholder="Name" required></div>
+<div class="mb-3"><input type="email" class="form-control" id="email" placeholder="Email" required></div>
+<div class="mb-3"><textarea class="form-control" id="msg" rows="4" placeholder="Message" required></textarea></div>
+<button class="btn btn-custom">Send Message</button>
+</form><div class="mt-4 text-center">
+<a href="#" class="me-3"><i class="fab fa-linkedin fa-2x"></i></a>
+<a href="#"><i class="fab fa-github fa-2x"></i></a>
+</div>
+</div>
+</section><!-- Fix scroll offset for navbar --><style>
+html {
+    scroll-padding-top: 80px;
+}
+</style><div class="footer">
+<p>© 2026 Shahana | Portfolio</p>
+</div><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script><script>
+// typing effect
+const text = ["Python Developer", "MCA Student", "Tech Enthusiast"];
+let i=0,j=0,current="",isDeleting=false;
+function type(){
+current = text[i];
+document.getElementById("typing").textContent = current.substring(0,j);
+if(!isDeleting && j<current.length) j++;
+else if(isDeleting && j>0) j--;
+else {
+isDeleting = !isDeleting;
+if(!isDeleting) i=(i+1)%text.length;
+}
+setTimeout(type,isDeleting?60:100);
+}
+type();
+
+// fade animation
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+document.querySelectorAll('.fade-in').forEach(el=>observer.observe(el));
+
+// form
+function sendMsg(){
+alert("Message sent successfully!");
+return false;
+}
+</script></body>
+</html>
